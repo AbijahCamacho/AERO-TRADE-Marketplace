@@ -20,6 +20,7 @@ Available Aircraft (pages/aircraft.html)
 Aircraft Details (pages/aircraft-details.html)
 Aircraft Submission Form (pages/submit.html)
 Help and FAQ (pages/help.html)
+
 Credits
 
 Cessna 172 Skyhawk aircraft photo, by Michael Anderson, via Unsplash. Airbus A320 passenger aircraft photo, by Daniel Carter, via Pexels. Airplane wing above the clouds photo, by James Wilson, via Pixabay. Gulfstream private jet photo, by Robert Mitchell, via Unsplash.
